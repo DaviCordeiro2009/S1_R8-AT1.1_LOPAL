@@ -1,0 +1,11 @@
+let numeros = [];
+
+for (let i = 0; i < 7; i++) {
+    numeros[i] = Math.floor(Math.random()*100);    
+}
+
+alert("resultados");
+
+for (let i = 0; i < 7; i++) {
+    alert(numeros[i]);
+}
